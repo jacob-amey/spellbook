@@ -1,6 +1,6 @@
 # Spellbook
 
-Live Demo Link:https://spellbook-kohl.vercel.app
+[Try a sample deck](https://spellbook-kohl.vercel.app/decks) · [Explore cards](https://spellbook-kohl.vercel.app/explore)
 
 A Magic: The Gathering card research and deck-building app built with **Next.js,
 React, TypeScript, and Tailwind CSS**. Search the Scryfall archive, compare
@@ -10,9 +10,15 @@ printings and rulings, and build decks that survive browser reloads.
 
 ![Spellbook homepage with search beside the horizontally scrolling card selection](docs/screenshots/home.png)
 
-[Architecture and tradeoffs](docs/architecture.md) ·
-[Testing](docs/testing.md) · [Deployment](docs/deployment.md) ·
-[Contributing](CONTRIBUTING.md)
+## Run locally
+
+Use Node.js 24 and npm. From the repository root, run `npm ci` followed by `npm run dev`. Open http://localhost:3000. No API key or database is required. Card search uses Scryfall. Decks stay in this browser and origin, so export JSON before switching devices.
+
+## Verify a change
+
+Run `npm run check` for lint, types and unit tests. For the production build and browser suite, run `npx playwright install chromium` and then `npm run verify`. Live artwork checks are opt-in. See [test scope](docs/testing.md).
+
+[Architecture](docs/architecture.md) · [Deployment](docs/deployment.md) · [CI runs](https://github.com/jacob-amey/spellbook/actions/workflows/ci.yml)
 
 More screenshots: [filtered Explore](docs/screenshots/explore.png) ·
 [populated deck workspace](docs/screenshots/deck.png) ·
